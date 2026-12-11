@@ -19,13 +19,12 @@ export const projects: Project[] = [
   {
     id: "perfacto",
     name: "Perfacto E-Commerce",
-    description: "A modern e-commerce store built with React, featuring a user-friendly interface, secure payments, and efficient product browsing.",
-    techStack: ["React", "Redux", "Payment Integration"],
+    description: "A React and TypeScript e-commerce application with a product catalogue, secure payment integration and an optimized checkout flow.",
+    techStack: ["React", "TypeScript", "Payment Integration"],
     features: [
-      "User-friendly interface",
-      "Secure payment processing",
-      "Efficient product browsing",
-      "Responsive design"
+      "Product catalogue",
+      "Secure payment integration",
+      "Optimized checkout flow"
     ],
     category: "react",
     image: "/image1.png",
