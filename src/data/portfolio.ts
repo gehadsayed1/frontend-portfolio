@@ -29,7 +29,6 @@ export const projects: Project[] = [
     ],
     category: "react",
     image: "/image1.png",
-    link: "https://perfacto.netlify.app/",
     scale: {},
     highlights: ["E-commerce functionality", "Secure payments"]
   },
@@ -109,7 +108,6 @@ export const projects: Project[] = [
     ],
     category: "vue", // Categorizing as vue/generic
     image: "/image16.png",
-    link: "https://absherbelkhair.com/",
     scale: {},
     highlights: ["Landing page design", "International client"]
   },
