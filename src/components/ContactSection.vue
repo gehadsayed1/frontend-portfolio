@@ -256,7 +256,7 @@ onMounted(() => {
               </a>
 
               <a
-                href="https://wa.me/201033671306"
+                :href="SOCIAL_LINKS.whatsapp"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-dark-bg border-2 border-lavender-200 dark:border-dark-border text-gray-700 dark:text-gray-300 hover:border-lavender-500 hover:text-lavender-600 dark:hover:text-lavender-400 rounded-lg transition-all hover:scale-105"
