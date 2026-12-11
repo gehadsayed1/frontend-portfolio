@@ -19,12 +19,13 @@ export const projects: Project[] = [
   {
     id: "perfacto",
     name: "Perfacto E-Commerce",
-    description: "A React and TypeScript e-commerce application with a product catalogue, secure payment integration and an optimized checkout flow.",
-    techStack: ["React", "TypeScript", "Payment Integration"],
+    description: "A modern e-commerce store built with React, featuring a user-friendly interface, secure payments, and efficient product browsing.",
+    techStack: ["React", "Redux", "Payment Integration"],
     features: [
-      "Product catalogue",
-      "Secure payment integration",
-      "Optimized checkout flow"
+      "User-friendly interface",
+      "Secure payment processing",
+      "Efficient product browsing",
+      "Responsive design"
     ],
     category: "react",
     image: "/image1.png",
@@ -98,14 +99,13 @@ export const projects: Project[] = [
   {
     id: "absherbelkhair",
     name: "Absherbelkhair Landing Page",
-    description: "A professional landing page designed for clearing travel papers in Dubai, focusing on clear communication and conversion.",
-    techStack: ["HTML", "CSS", "Bootstrap"],
+    description: "A web platform for a Saudi company that provides travel document and paperwork services.",
+    techStack: [],
     features: [
-      "High conversion design",
-      "Responsive layout",
-      "Clear call-to-actions"
+      "Travel document services",
+      "Paperwork services"
     ],
-    category: "vue", // Categorizing as vue/generic
+    category: "vue",
     image: "/image16.png",
     scale: {},
     highlights: ["Landing page design", "International client"]
