@@ -63,7 +63,7 @@ const isActive = (section: string) => activeSection.value === section
         <!-- Logo -->
         <div class="flex items-center gap-2 text-xl font-bold bg-gradient-to-r from-lavender-600 to-lavender-400 bg-clip-text text-transparent pb-2">
           <Sparkles :size="24" class="text-lavender-500" />
-          <span>Jihed</span>
+          <span>Jihad</span>
         </div>
 
         <!-- Navigation Links -->
@@ -222,7 +222,7 @@ const isActive = (section: string) => activeSection.value === section
     <div class="flex justify-between items-center h-14 px-4">
       <div class="flex items-center gap-2 text-lg font-bold bg-gradient-to-r from-lavender-600 to-lavender-400 bg-clip-text text-transparent pb-2">
         <Sparkles :size="20" class="text-lavender-500" />
-        <span>Jihed</span>
+        <span>Jihad</span>
       </div>
       <button
         @click="toggleLanguage"
