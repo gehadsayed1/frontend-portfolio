@@ -98,8 +98,8 @@ export const projects: Project[] = [
   {
     id: "absherbelkhair",
     name: "Absherbelkhair Landing Page",
-    description: "A web platform for a Saudi company that provides travel document and paperwork services.",
-    techStack: [],
+    description: "A web platform built with Vue for a Saudi company that provides travel document and paperwork services.",
+    techStack: ["Vue"],
     features: [
       "Travel document services",
       "Paperwork services"
