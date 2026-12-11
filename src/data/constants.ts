@@ -12,15 +12,15 @@ export const PERSONAL_INFO = {
 // Social Media Links
 export const SOCIAL_LINKS = {
   github: 'https://github.com/gehadsayed1',
-  linkedin: 'https://www.linkedin.com/',
+  linkedin: 'https://www.linkedin.com/in/jihad-sayed-91055535b',
   twitter: 'https://twitter.com/', 
-  whatsapp: 'https://wa.me/201033671306'
+  whatsapp: 'https://wa.me/201010599883'
 }
 
 // Contact Information
 export const CONTACT_INFO = {
   email: PERSONAL_INFO.email,
-  phone: '+201033671306',
+  phone: '+201010599883',
   availability: 'Available for freelance projects',
   availabilityAr: 'متاحة لمشاريع العمل الحر',
 }
